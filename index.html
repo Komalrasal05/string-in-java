@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript String Tools</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f4f7fb; }
+    .app-card { max-width: 980px; }
+    #result { min-height: 110px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .tool-button { min-height: 48px; }
+  </style>
+</head>
+<body>
+  <main class="container py-5">
+    <div class="card app-card shadow-sm mx-auto border-0">
+      <div class="card-body p-4 p-md-5">
+        <h1 class="h2 mb-2">JavaScript String Tools</h1>
+        <p class="text-secondary mb-4">Enter text, then choose an operation. Results appear below.</p>
+
+        <div class="row g-4">
+          <div class="col-12">
+            <label for="inputpara" class="form-label fw-semibold">Your text</label>
+            <textarea class="form-control" id="inputpara" rows="5" placeholder="Type or paste text here..."></textarea>
+          </div>
+          <div class="col-12">
+            <h2 class="h5 mb-3">Choose an operation</h2>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-2">
+              <div class="col"><button class="btn btn-primary w-100 tool-button" data-action="capitalize">Capitalize first letter</button></div>
+              <div class="col"><button class="btn btn-primary w-100 tool-button" data-action="lowercase">Convert to lowercase</button></div>
+              <div class="col"><button class="btn btn-primary w-100 tool-button" data-action="titlecase">Title Case</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="spaces">Count spaces</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="hyphens">Replace spaces with hyphens</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="lines">Count lines</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="vowels">Count vowels</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="consonants">Count consonants</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="reverse">Reverse the string</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="palindrome">Check palindrome</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="sort">Sort characters</button></div>
+              <div class="col"><button class="btn btn-outline-primary w-100 tool-button" data-action="reverseWords">Reverse word order</button></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <label for="result" class="form-label fw-semibold mb-0">Result</label>
+              <button id="clearButton" class="btn btn-sm btn-link text-decoration-none">Clear</button>
+            </div>
+            <div id="result" class="form-control bg-light" role="status" aria-live="polite">Your result will appear here.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
